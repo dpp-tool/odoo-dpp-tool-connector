@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="product_template_form_view_dpp_tool" model="ir.ui.view">
+        <field name="name">product.template.form.dpp.tool</field>
+        <field name="model">product.template</field>
+        <field name="inherit_id" ref="product.product_template_only_form_view"/>
+        <field name="arch" type="xml">
+            <xpath expr="//notebook" position="inside">
+                <page string="Digital product passport" name="dpp_tool">
+                    <group>
+                        <group string="Passport">
+                            <field name="dpp_tool_passport_url" widget="url"/>
+                            <field name="dpp_tool_qr_url" widget="url"/>
+                            <field name="dpp_tool_product_id" invisible="not dpp_tool_product_id"/>
+                        </group>
+                        <group string="Sending to DPP-Tool">
+                            <field name="dpp_tool_status"/>
+                            <field name="dpp_tool_synced_at" invisible="not dpp_tool_synced_at"/>
+                            <field name="dpp_tool_error" invisible="not dpp_tool_error"/>
+                        </group>
+                    </group>
+                    <button name="action_dpp_tool_sync" type="object" class="btn-primary"
+                            string="Create or update the passport"/>
+                    <p class="text-muted mt-3">
+                        The button sends the name, internal reference, barcode, sales description and weight
+                        of this product to DPP-Tool, once sending has been allowed in the settings.
+                        The links above stay on the product whatever happens to the DPP-Tool account.
+                        The module transmits what you enter; it does not check or guarantee regulatory compliance.
+                    </p>
+                </page>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="product_template_search_view_dpp_tool" model="ir.ui.view">
+        <field name="name">product.template.search.dpp.tool</field>
+        <field name="model">product.template</field>
+        <field name="inherit_id" ref="product.product_template_search_view"/>
+        <field name="arch" type="xml">
+            <xpath expr="//search" position="inside">
+                <separator/>
+                <filter string="With a passport" name="dpp_tool_with" domain="[('dpp_tool_passport_url', '!=', False)]"/>
+                <filter string="Passport in error" name="dpp_tool_error" domain="[('dpp_tool_status', '=', 'error')]"/>
+                <filter string="Passport queued" name="dpp_tool_queued" domain="[('dpp_tool_status', '=', 'queued')]"/>
+            </xpath>
+        </field>
+    </record>
+</odoo>

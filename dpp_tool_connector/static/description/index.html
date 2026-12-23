@@ -1,0 +1,85 @@
+<section class="oe_container">
+  <div class="oe_row oe_spaced">
+    <h2 class="oe_slogan">DPP-Tool Connector</h2>
+    <h3 class="oe_slogan">Digital product passports created from your Odoo products</h3>
+    <p>
+      The connector sends the products you choose to DPP-Tool (dpp-tool.com), which creates the digital product
+      passport, and stores the passport link and the QR code link on the product in Odoo.
+    </p>
+    <img class="oe_picture oe_screenshot" src="main_screenshot.png" alt="Digital product passport tab on an Odoo product"/>
+  </div>
+</section>
+
+<section class="oe_container">
+  <div class="oe_row oe_spaced">
+    <h3>This module needs an external service</h3>
+    <p>
+      DPP-Tool is a web service operated outside Odoo. Sending products requires an API key of a DPP-Tool
+      account, and <strong>API access requires a paid DPP-Tool subscription</strong>, taken separately on the
+      DPP-Tool website. The module itself is free.
+    </p>
+    <p>
+      The module installs and runs without a key. Without a key, with a key that is no longer valid or after
+      the subscription has ended, nothing is blocked, hidden or deleted: products stay fully usable and every
+      passport link already stored on a product stays readable and editable. Only the sending of new data stops.
+    </p>
+  </div>
+</section>
+
+<section class="oe_container">
+  <div class="oe_row oe_spaced">
+    <h3>Data sent to DPP-Tool</h3>
+    <p>
+      Nothing is transmitted until an administrator ticks the consent box in Settings &gt; DPP-Tool.
+      After that, only for the products a user sends (button on the product, action on the product list),
+      the module transmits:
+    </p>
+    <ul>
+      <li>product name, internal reference, barcode (when it is a valid GTIN), sales description and weight;</li>
+      <li>the sector and the manufacturer name entered in the settings (the company name by default);</li>
+      <li>a technical reference made of a prefix and the Odoo product id, used to update the same passport later.</li>
+    </ul>
+    <p>
+      No customer, order, price, stock or user data is sent. The connection test transmits the API key only.
+      Unticking the consent box stops every sending. The DPP-Tool privacy policy is published at
+      dpp-tool.com/en/privacy/ and is linked from the consent screen of the module.
+    </p>
+    <img class="oe_picture oe_screenshot" src="settings.png" alt="Consent box and API key in the settings"/>
+  </div>
+</section>
+
+<section class="oe_container">
+  <div class="oe_row oe_spaced">
+    <h3>What the module does</h3>
+    <ul>
+      <li>A "Digital product passport" tab on the product, with the passport link, the QR code link, the status
+          and the exact message of the last refusal.</li>
+      <li>"Create or update the passport" on one product, or on a selection from the product list. Sending the
+          same product again updates its passport: the link does not change.</li>
+      <li>Beyond twenty products at once, or when the service cannot be reached, products wait in a queue that
+          a scheduled action works through, within the hourly request limit of the DPP-Tool account.</li>
+      <li>Filters on the product list: with a passport, queued, in error.</li>
+    </ul>
+    <img class="oe_picture oe_screenshot" src="list_action.png" alt="Action on a selection of products"/>
+    <h3>What it does not do</h3>
+    <ul>
+      <li>One passport per product template: variants do not get a passport of their own.</li>
+      <li>No battery passport per serial number, no document or image upload, no automatic sending when a
+          product is saved.</li>
+      <li>The module transmits what you enter. It does not check or guarantee regulatory compliance.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="oe_container">
+  <div class="oe_row oe_spaced">
+    <h3>Set-up</h3>
+    <ol>
+      <li>Open Settings &gt; DPP-Tool, read the list of data sent and tick the consent box.</li>
+      <li>Paste the API key of the DPP-Tool account (a key with write access) and test the connection.</li>
+      <li>Choose the sector, and the manufacturer name if it differs from the company name.</li>
+      <li>Open a product, tab "Digital product passport", and press "Create or update the passport".</li>
+    </ol>
+    <p>Support: <a href="mailto:contact@dpp-tool.com">contact@dpp-tool.com</a></p>
+  </div>
+</section>

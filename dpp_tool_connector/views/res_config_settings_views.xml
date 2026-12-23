@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="res_config_settings_view_form_dpp_tool" model="ir.ui.view">
+        <field name="name">res.config.settings.view.form.dpp.tool</field>
+        <field name="model">res.config.settings</field>
+        <field name="inherit_id" ref="base.res_config_settings_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//form" position="inside">
+                <app data-string="DPP-Tool" string="DPP-Tool" name="dpp_tool_connector">
+                    <block title="Consent" name="dpp_tool_consent_block">
+                        <setting id="dpp_tool_consent_setting"
+                                 help="Nothing leaves this database until this box is ticked. Unticking it stops every sending; passport links already stored on products are kept.">
+                            <field name="dpp_tool_consent"/>
+                            <div class="text-muted mt-2">
+                                DPP-Tool is an external service that needs its own paid subscription for API access.
+                                For the products a user chooses to send, the module transmits: product name,
+                                internal reference, barcode, sales description, weight, the sector and manufacturer
+                                name below, and a technical reference (prefix and Odoo product id).
+                                No customer, order, price, stock or user data is sent.
+                            </div>
+                            <div class="mt-2">
+                                <a href="https://dpp-tool.com/en/privacy/" target="_blank" rel="noopener">DPP-Tool privacy policy</a>
+                            </div>
+                        </setting>
+                    </block>
+                    <block title="DPP-Tool account" name="dpp_tool_account_block">
+                        <setting id="dpp_tool_key_setting"
+                                 help="Without a key, or with a key that is no longer valid, the module stays installed and the stored passport links stay available; only sending is impossible.">
+                            <field name="dpp_tool_api_key" password="True"/>
+                            <div class="mt-2">
+                                <button name="action_dpp_tool_test" type="object" class="btn-link"
+                                        string="Test the connection" icon="oi-arrow-right"/>
+                            </div>
+                        </setting>
+                    </block>
+                    <block title="Passports" name="dpp_tool_passport_block">
+                        <setting id="dpp_tool_sector_setting" help="Sector used for the passports created from this database.">
+                            <field name="dpp_tool_sector"/>
+                        </setting>
+                        <setting id="dpp_tool_manufacturer_setting" help="Left empty, the company name is used.">
+                            <field name="dpp_tool_manufacturer_name"/>
+                        </setting>
+                        <setting id="dpp_tool_prefix_setting"
+                                 help="Use a different prefix for each database linked to the same DPP-Tool account. Default: odoo.">
+                            <field name="dpp_tool_prefix" placeholder="odoo"/>
+                        </setting>
+                    </block>
+                </app>
+            </xpath>
+        </field>
+    </record>
+</odoo>

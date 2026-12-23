@@ -1,0 +1,452 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* dpp_tool_connector
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0-20261215\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-23 16:03+0000\n"
+"PO-Revision-Date: 2026-12-23 16:03+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: fr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: dpp_tool_connector
+#. odoo-python
+#: code:addons/dpp_tool_connector/models/product_template.py:0
+msgid "%s passport(s) created or updated."
+msgstr "%s passeport(s) créé(s) ou mis à jour."
+
+#. module: dpp_tool_connector
+#. odoo-python
+#: code:addons/dpp_tool_connector/models/product_template.py:0
+msgid "%s product(s) queued: they are sent by the scheduled action."
+msgstr "%s produit(s) en file d'attente : l'action planifiée les envoie."
+
+#. module: dpp_tool_connector
+#. odoo-python
+#: code:addons/dpp_tool_connector/models/product_template.py:0
+msgid "%s product(s) refused."
+msgstr "%s produit(s) refusé(s)."
+
+#. module: dpp_tool_connector
+#: model:ir.model.fields,field_description:dpp_tool_connector.field_res_config_settings__dpp_tool_consent
+msgid "Allow this database to send product data to DPP-Tool"
+msgstr "Autoriser cette base à envoyer des données de produits à DPP-Tool"
+
+#. module: dpp_tool_connector
+#: model:ir.model,name:dpp_tool_connector.model_res_config_settings
+msgid "Config Settings"
+msgstr "Paramètres de configuration"
+
+#. module: dpp_tool_connector
+#. odoo-python
+#: code:addons/dpp_tool_connector/models/res_config_settings.py:0
+msgid "Connected to DPP-Tool (plan: %s)."
+msgstr "Connecté à DPP-Tool (offre : %s)."
+
+#. module: dpp_tool_connector
+#. odoo-python
+#: code:addons/dpp_tool_connector/models/res_config_settings.py:0
+msgid ""
+"Connected, but the DPP-Tool account is over its plan limit: updates are "
+"paused."
+msgstr ""
+"Connecté, mais le compte DPP-Tool dépasse la limite de son offre : les mises"
+" à jour sont en pause."
+
+#. module: dpp_tool_connector
+#. odoo-python
+#: code:addons/dpp_tool_connector/models/res_config_settings.py:0
+msgid ""
+"Connected, but this key is read-only: passports cannot be created with it."
+msgstr ""
+"Connecté, mais cette clé est en lecture seule : elle ne permet pas de créer "
+"des passeports."
+
+#. module: dpp_tool_connector
+#: model_terms:ir.ui.view,arch_db:dpp_tool_connector.res_config_settings_view_form_dpp_tool
+msgid "Consent"
+msgstr "Accord"
+
+#. module: dpp_tool_connector
+#: model:ir.model.fields.selection,name:dpp_tool_connector.selection__res_config_settings__dpp_tool_sector__construction
+msgid "Construction products"
+msgstr "Produits de construction"
+
+#. module: dpp_tool_connector
+#: model:ir.actions.server,name:dpp_tool_connector.action_dpp_tool_sync_products
+msgid "Create or update digital product passports"
+msgstr "Créer ou mettre à jour les passeports numériques de produit"
+
+#. module: dpp_tool_connector
+#: model_terms:ir.ui.view,arch_db:dpp_tool_connector.product_template_form_view_dpp_tool
+msgid "Create or update the passport"
+msgstr "Créer ou mettre à jour le passeport"
+
+#. module: dpp_tool_connector
+#: model_terms:ir.ui.view,arch_db:dpp_tool_connector.res_config_settings_view_form_dpp_tool
+msgid "DPP-Tool"
+msgstr "DPP-Tool"
+
+#. module: dpp_tool_connector
+#: model:ir.model.fields,field_description:dpp_tool_connector.field_res_config_settings__dpp_tool_api_key
+msgid "DPP-Tool API key"
+msgstr "Clé API DPP-Tool"
+
+#. module: dpp_tool_connector
+#: model_terms:ir.ui.view,arch_db:dpp_tool_connector.res_config_settings_view_form_dpp_tool
+msgid "DPP-Tool account"
+msgstr "Compte DPP-Tool"
+
+#. module: dpp_tool_connector
+#. odoo-python
+#: code:addons/dpp_tool_connector/models/product_template.py:0
+msgid "DPP-Tool answered with a server error. Try again later."
+msgstr "DPP-Tool a répondu par une erreur de serveur. Réessayez plus tard."
+
+#. module: dpp_tool_connector
+#. odoo-python
+#: code:addons/dpp_tool_connector/models/product_template.py:0
+msgid "DPP-Tool could not be reached. Try again later."
+msgstr "DPP-Tool est injoignable. Réessayez plus tard."
+
+#. module: dpp_tool_connector
+#. odoo-python
+#: code:addons/dpp_tool_connector/models/product_template.py:0
+msgid "DPP-Tool does not recognise this API key."
+msgstr "DPP-Tool ne reconnaît pas cette clé API."
+
+#. module: dpp_tool_connector
+#: model:ir.model.fields,field_description:dpp_tool_connector.field_product_product__dpp_tool_product_id
+#: model:ir.model.fields,field_description:dpp_tool_connector.field_product_template__dpp_tool_product_id
+msgid "DPP-Tool identifier"
+msgstr "Identifiant DPP-Tool"
+
+#. module: dpp_tool_connector
+#: model_terms:ir.ui.view,arch_db:dpp_tool_connector.res_config_settings_view_form_dpp_tool
+msgid ""
+"DPP-Tool is an external service that needs its own paid subscription for API access.\n"
+"                                For the products a user chooses to send, the module transmits: product name,\n"
+"                                internal reference, barcode, sales description, weight, the sector and manufacturer\n"
+"                                name below, and a technical reference (prefix and Odoo product id).\n"
+"                                No customer, order, price, stock or user data is sent."
+msgstr "DPP-Tool"
+
+#. module: dpp_tool_connector
+#: model_terms:ir.ui.view,arch_db:dpp_tool_connector.res_config_settings_view_form_dpp_tool
+msgid "DPP-Tool privacy policy"
+msgstr "Politique de confidentialité de DPP-Tool"
+
+#. module: dpp_tool_connector
+#. odoo-python
+#: code:addons/dpp_tool_connector/models/product_template.py:0
+msgid "DPP-Tool refused the data: %s"
+msgstr "DPP-Tool a refusé les données : %s"
+
+#. module: dpp_tool_connector
+#. odoo-python
+#: code:addons/dpp_tool_connector/models/product_template.py:0
+msgid "DPP-Tool refused the request (%(status)s): %(error)s"
+msgstr "DPP-Tool a refusé la demande (%(status)s) : %(error)s"
+
+#. module: dpp_tool_connector
+#: model:ir.actions.server,name:dpp_tool_connector.ir_cron_dpp_tool_sync_ir_actions_server
+msgid "DPP-Tool: send queued products"
+msgstr "DPP-Tool : envoyer les produits en file d'attente"
+
+#. module: dpp_tool_connector
+#: model_terms:ir.ui.view,arch_db:dpp_tool_connector.product_template_form_view_dpp_tool
+msgid "Digital product passport"
+msgstr "Passeport numérique de produit"
+
+#. module: dpp_tool_connector
+#: model:ir.model.fields,field_description:dpp_tool_connector.field_product_product__dpp_tool_attempts
+#: model:ir.model.fields,field_description:dpp_tool_connector.field_product_template__dpp_tool_attempts
+msgid "Passport sending attempts"
+msgstr "Tentatives d'envoi du passeport"
+
+#. module: dpp_tool_connector
+#: model:ir.model.fields.selection,name:dpp_tool_connector.selection__res_config_settings__dpp_tool_sector__electronics
+msgid "Electronics"
+msgstr "Électronique"
+
+#. module: dpp_tool_connector
+#. odoo-python
+#: code:addons/dpp_tool_connector/models/res_config_settings.py:0
+msgid "Enter the API key first."
+msgstr "Saisissez d'abord la clé API."
+
+#. module: dpp_tool_connector
+#: model:ir.model.fields.selection,name:dpp_tool_connector.selection__product_template__dpp_tool_status__error
+msgid "Error"
+msgstr "Erreur"
+
+#. module: dpp_tool_connector
+#: model:ir.model.fields.selection,name:dpp_tool_connector.selection__res_config_settings__dpp_tool_sector__furniture
+msgid "Furniture"
+msgstr "Mobilier"
+
+#. module: dpp_tool_connector
+#. odoo-python
+#: code:addons/dpp_tool_connector/models/product_template.py:0
+msgid "Hourly request limit of the DPP-Tool account reached. Try again later."
+msgstr ""
+"Limite horaire de requêtes du compte DPP-Tool atteinte. Réessayez plus tard."
+
+#. module: dpp_tool_connector
+#: model:ir.model.fields,help:dpp_tool_connector.field_res_config_settings__dpp_tool_api_key
+msgid "Key of your DPP-Tool account, with write access."
+msgstr "Clé de votre compte DPP-Tool, avec accès en écriture."
+
+#. module: dpp_tool_connector
+#: model:ir.model.fields,field_description:dpp_tool_connector.field_product_product__dpp_tool_error
+#: model:ir.model.fields,field_description:dpp_tool_connector.field_product_template__dpp_tool_error
+msgid "Last passport error"
+msgstr "Dernière erreur du passeport"
+
+#. module: dpp_tool_connector
+#: model_terms:ir.ui.view,arch_db:dpp_tool_connector.res_config_settings_view_form_dpp_tool
+msgid "Left empty, the company name is used."
+msgstr "Laissé vide, le nom de la société est utilisé."
+
+#. module: dpp_tool_connector
+#: model:ir.model.fields,field_description:dpp_tool_connector.field_res_config_settings__dpp_tool_manufacturer_name
+msgid "Manufacturer name"
+msgstr "Nom du fabricant"
+
+#. module: dpp_tool_connector
+#. odoo-python
+#: code:addons/dpp_tool_connector/models/product_template.py:0
+msgid ""
+"Nothing has been sent: an administrator must first allow the sending of "
+"product data in Settings > DPP-Tool."
+msgstr ""
+"Rien n'a été envoyé : un administrateur doit d'abord autoriser l'envoi des "
+"données de produits dans Paramètres > DPP-Tool."
+
+#. module: dpp_tool_connector
+#. odoo-python
+#: code:addons/dpp_tool_connector/models/product_template.py:0
+msgid ""
+"Nothing has been sent: enter the DPP-Tool API key in Settings > DPP-Tool."
+msgstr ""
+"Rien n'a été envoyé : saisissez la clé API DPP-Tool dans Paramètres > DPP-"
+"Tool."
+
+#. module: dpp_tool_connector
+#: model_terms:ir.ui.view,arch_db:dpp_tool_connector.res_config_settings_view_form_dpp_tool
+msgid ""
+"Nothing leaves this database until this box is ticked. Unticking it stops "
+"every sending; passport links already stored on products are kept."
+msgstr ""
+"Rien ne sort de cette base tant que cette case n'est pas cochée. La décocher"
+" arrête tout envoi ; les liens de passeport déjà enregistrés sur les "
+"produits sont conservés."
+
+#. module: dpp_tool_connector
+#: model:ir.model.fields.selection,name:dpp_tool_connector.selection__res_config_settings__dpp_tool_sector__other
+msgid "Other"
+msgstr "Autre"
+
+#. module: dpp_tool_connector
+#: model_terms:ir.ui.view,arch_db:dpp_tool_connector.product_template_form_view_dpp_tool
+msgid "Passport"
+msgstr "Passeport"
+
+#. module: dpp_tool_connector
+#: model_terms:ir.ui.view,arch_db:dpp_tool_connector.product_template_search_view_dpp_tool
+msgid "Passport in error"
+msgstr "Passeport en erreur"
+
+#. module: dpp_tool_connector
+#: model:ir.model.fields,field_description:dpp_tool_connector.field_product_product__dpp_tool_passport_url
+#: model:ir.model.fields,field_description:dpp_tool_connector.field_product_template__dpp_tool_passport_url
+msgid "Passport link"
+msgstr "Lien du passeport"
+
+#. module: dpp_tool_connector
+#: model_terms:ir.ui.view,arch_db:dpp_tool_connector.product_template_search_view_dpp_tool
+msgid "Passport queued"
+msgstr "Passeport en file d'attente"
+
+#. module: dpp_tool_connector
+#: model:ir.model.fields,field_description:dpp_tool_connector.field_product_product__dpp_tool_synced_at
+#: model:ir.model.fields,field_description:dpp_tool_connector.field_product_template__dpp_tool_synced_at
+msgid "Passport sent on"
+msgstr "Passeport envoyé le"
+
+#. module: dpp_tool_connector
+#: model:ir.model.fields,field_description:dpp_tool_connector.field_product_product__dpp_tool_status
+#: model:ir.model.fields,field_description:dpp_tool_connector.field_product_template__dpp_tool_status
+msgid "Passport status"
+msgstr "État du passeport"
+
+#. module: dpp_tool_connector
+#: model_terms:ir.ui.view,arch_db:dpp_tool_connector.res_config_settings_view_form_dpp_tool
+msgid "Passports"
+msgstr "Passeports"
+
+#. module: dpp_tool_connector
+#: model:ir.model,name:dpp_tool_connector.model_product_template
+msgid "Product"
+msgstr "Produit"
+
+#. module: dpp_tool_connector
+#. odoo-python
+#: code:addons/dpp_tool_connector/models/product_template.py:0
+msgid ""
+"Product limit of the DPP-Tool plan reached: no new passport can be created."
+msgstr ""
+"Limite de produits de l'offre DPP-Tool atteinte : aucun nouveau passeport ne"
+" peut être créé."
+
+#. module: dpp_tool_connector
+#: model:ir.model.fields,field_description:dpp_tool_connector.field_product_product__dpp_tool_qr_url
+#: model:ir.model.fields,field_description:dpp_tool_connector.field_product_template__dpp_tool_qr_url
+msgid "QR code link"
+msgstr "Lien du QR code"
+
+#. module: dpp_tool_connector
+#: model:ir.model.fields.selection,name:dpp_tool_connector.selection__product_template__dpp_tool_status__queued
+msgid "Queued"
+msgstr "En file d'attente"
+
+#. module: dpp_tool_connector
+#: model:ir.model.fields,field_description:dpp_tool_connector.field_res_config_settings__dpp_tool_prefix
+msgid "Reference prefix"
+msgstr "Préfixe de référence"
+
+#. module: dpp_tool_connector
+#: model:ir.model.fields,field_description:dpp_tool_connector.field_res_config_settings__dpp_tool_sector
+msgid "Sector of the passports"
+msgstr "Secteur des passeports"
+
+#. module: dpp_tool_connector
+#: model_terms:ir.ui.view,arch_db:dpp_tool_connector.res_config_settings_view_form_dpp_tool
+msgid "Sector used for the passports created from this database."
+msgstr "Secteur utilisé pour les passeports créés depuis cette base."
+
+#. module: dpp_tool_connector
+#: model_terms:ir.ui.view,arch_db:dpp_tool_connector.product_template_form_view_dpp_tool
+msgid "Sending to DPP-Tool"
+msgstr "Envoi vers DPP-Tool"
+
+#. module: dpp_tool_connector
+#. odoo-python
+#: code:addons/dpp_tool_connector/models/product_template.py:0
+msgid ""
+"Several DPP-Tool products have this reference: link the right one by hand in"
+" DPP-Tool."
+msgstr ""
+"Plusieurs produits DPP-Tool portent cette référence : rattachez le bon à la "
+"main dans DPP-Tool."
+
+#. module: dpp_tool_connector
+#: model:ir.model.fields,help:dpp_tool_connector.field_res_config_settings__dpp_tool_manufacturer_name
+msgid "Shown on the passports. Left empty, the company name is used."
+msgstr ""
+"Affiché sur les passeports. Laissé vide, le nom de la société est utilisé."
+
+#. module: dpp_tool_connector
+#: model:ir.model.fields,help:dpp_tool_connector.field_res_config_settings__dpp_tool_prefix
+msgid ""
+"Start of the technical reference of each passport (default: odoo). Use a "
+"different prefix for each database linked to the same DPP-Tool account."
+msgstr ""
+"Début de la référence technique de chaque passeport (par défaut : odoo). "
+"Utilisez un préfixe différent pour chaque base reliée au même compte DPP-"
+"Tool."
+
+#. module: dpp_tool_connector
+#: model_terms:ir.ui.view,arch_db:dpp_tool_connector.res_config_settings_view_form_dpp_tool
+msgid "Test the connection"
+msgstr "Tester la connexion"
+
+#. module: dpp_tool_connector
+#: model:ir.model.fields.selection,name:dpp_tool_connector.selection__res_config_settings__dpp_tool_sector__textiles
+msgid "Textiles"
+msgstr "Textile"
+
+#. module: dpp_tool_connector
+#. odoo-python
+#: code:addons/dpp_tool_connector/models/product_template.py:0
+msgid "The DPP-Tool account is over its plan limit: updates are paused."
+msgstr ""
+"Le compte DPP-Tool dépasse la limite de son offre : les mises à jour sont en"
+" pause."
+
+#. module: dpp_tool_connector
+#: model_terms:ir.ui.view,arch_db:dpp_tool_connector.product_template_form_view_dpp_tool
+msgid ""
+"The button sends the name, internal reference, barcode, sales description and weight\n"
+"                        of this product to DPP-Tool, once sending has been allowed in the settings.\n"
+"                        The links above stay on the product whatever happens to the DPP-Tool account.\n"
+"                        The module transmits what you enter; it does not check or guarantee regulatory compliance."
+msgstr ""
+"Le bouton envoie à DPP-Tool le nom, la référence interne, le code-barres, la"
+" description de vente et le poids de ce produit, une fois l'envoi autorisé "
+"dans les paramètres. Les liens ci-dessus restent sur le produit quoi qu'il "
+"arrive au compte DPP-Tool. Le module transmet ce que vous saisissez ; il ne "
+"vérifie ni ne garantit la conformité réglementaire."
+
+#. module: dpp_tool_connector
+#. odoo-python
+#: code:addons/dpp_tool_connector/models/product_template.py:0
+msgid "The plan of this DPP-Tool account does not include API access."
+msgstr "L'offre de ce compte DPP-Tool ne comprend pas l'accès API."
+
+#. module: dpp_tool_connector
+#. odoo-python
+#: code:addons/dpp_tool_connector/models/product_template.py:0
+msgid "The user of this API key can only read the DPP-Tool account."
+msgstr ""
+"L'utilisateur de cette clé API n'a qu'un accès en lecture au compte DPP-"
+"Tool."
+
+#. module: dpp_tool_connector
+#. odoo-python
+#: code:addons/dpp_tool_connector/models/product_template.py:0
+msgid "This API key is read-only. Use a key with write access."
+msgstr ""
+"Cette clé API est en lecture seule. Utilisez une clé avec accès en écriture."
+
+#. module: dpp_tool_connector
+#: model:ir.model.fields.selection,name:dpp_tool_connector.selection__product_template__dpp_tool_status__synced
+msgid "Up to date"
+msgstr "À jour"
+
+#. module: dpp_tool_connector
+#: model_terms:ir.ui.view,arch_db:dpp_tool_connector.res_config_settings_view_form_dpp_tool
+msgid ""
+"Use a different prefix for each database linked to the same DPP-Tool "
+"account. Default: odoo."
+msgstr ""
+"Utilisez un préfixe différent pour chaque base reliée au même compte DPP-"
+"Tool. Par défaut : odoo."
+
+#. module: dpp_tool_connector
+#: model_terms:ir.ui.view,arch_db:dpp_tool_connector.product_template_search_view_dpp_tool
+msgid "With a passport"
+msgstr "Avec un passeport"
+
+#. module: dpp_tool_connector
+#: model_terms:ir.ui.view,arch_db:dpp_tool_connector.res_config_settings_view_form_dpp_tool
+msgid ""
+"Without a key, or with a key that is no longer valid, the module stays "
+"installed and the stored passport links stay available; only sending is "
+"impossible."
+msgstr ""
+"Sans clé, ou avec une clé qui n'est plus valide, le module reste installé et"
+" les liens de passeport enregistrés restent disponibles ; seul l'envoi est "
+"impossible."
+
+#. module: dpp_tool_connector
+#: model_terms:ir.ui.view,arch_db:dpp_tool_connector.res_config_settings_view_form_dpp_tool
+msgid "odoo"
+msgstr "odoo"
