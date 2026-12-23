@@ -25,7 +25,7 @@ Without a key, with an invalid key or after the subscription has ended, the
 module stays installed and every passport link already stored on a product
 remains readable and editable.
 """,
-    "version": "18.0.1.0.0",
+    "version": "17.0.1.0.0",
     "category": "Inventory/Inventory",
     "author": "DPP-Tool",
     "website": "https://dpp-tool.com",

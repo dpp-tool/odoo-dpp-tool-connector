@@ -1,6 +1,6 @@
 # DPP-Tool Connector for Odoo
 
-Odoo 18 module that creates and updates digital product passports from Odoo products with a
+Odoo 17 module that creates and updates digital product passports from Odoo products with a
 [DPP-Tool](https://dpp-tool.com) account, and stores the passport link on each product.
 
 - **Free module, external service.** DPP-Tool is a web service operated outside Odoo. Sending products needs an
@@ -39,7 +39,7 @@ you enter: it does not check or guarantee regulatory compliance.
 
 ## Tests
 
-`./docker-test.sh test` installs the module on a throw-away Odoo 18 with PostgreSQL 16 and runs its tests.
+`./docker-test.sh test` installs the module on a throw-away Odoo 17 with PostgreSQL 16 and runs its tests.
 
 ## Licence and support
 

@@ -119,7 +119,8 @@ class ProductTemplate(models.Model):
 
     def action_dpp_tool_sync(self):
         """Button and list action: send the chosen products, queue the overflow."""
-        self.check_access("write")
+        self.check_access_rights("write")
+        self.check_access_rule("write")
         if self._dpp_tool_param("consent") not in ("True", "true", "1"):
             raise UserError(_(
                 "Nothing has been sent: an administrator must first allow the sending of product data "
